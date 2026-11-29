@@ -270,3 +270,70 @@ nav a.aktif {
     font-size: 0.9rem;
     line-height: 1.6;
 }
+
+/* Kitap detay sayfaları */
+/* Kitap detay sayfaları */
+
+.kitap-detay {
+    max-width: 700px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.kitap-detay img {
+    display: block;
+    width: 220px;
+    margin: 20px auto;
+}
+
+.kitap-detay p {
+    text-align: justify;
+    line-height: 1.8;
+}
+/* Okur Köşesi formu */
+
+.yorum-formu {
+    max-width: 600px;
+    margin: 30px auto;
+}
+
+.yorum-formu form {
+    margin-top: 20px;
+}
+
+.form-grup {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.form-grup label {
+    margin-bottom: 3px;
+}
+
+.form-grup input,
+.form-grup textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #E2D8CA;
+    border-radius: 5px;
+    font-family: inherit;
+}
+
+.form-grup textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.yorum-formu button {
+    padding: 10px 18px;
+    background-color: #234638;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.yorum-formu button:hover {
+    background-color: #8B2635;
+}
