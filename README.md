@@ -11,3 +11,5 @@ Kurulum ve Çalıştırma:
 2- Klasörü Visual Studio Code (VS Code) veya benzeri bir kod editörüyle açın.
 
 3- Live Server eklentisini kullanarak "index.html" dosyasını tarayıcınızda çalıştırın. Alternatif olarak dosyayı doğrudan tarayıcınızda da açabilirsiniz.
+
+Haftalık Videoların Olduğu Drive Linki:https://drive.google.com/drive/u/0/folders/1pmBWk6wbRWHsYdjI6m3FcvI_W4cb5qkz
