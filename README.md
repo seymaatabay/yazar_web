@@ -4,6 +4,15 @@ Bu proje BLM2537-Ağ Tabanlı Programlamaya Giriş dersi kapsamında kişisel ya
 
 Proje İçeriği: Biyografi, kitaplık, etkinlik ve iletişim sayfalarından oluşan bir web sitesidir.
 
+* index.html — Ana sayfa ve genel tanıtım
+* biyografi.html — Yazarın hayatı ve edebi geçmişi
+* kitaplik.html — Yazarın eserleri ve kitap detayları 
+* okurkosesi.html — Okur yorumları ve etkileşim alanı
+* etkinlik.html — İmza günü ve etkinlik takvimi 
+* iletisim.html  — Okur iletişim formu 
+* style.css — Tüm sayfaların ortak tasarım ve stil kuralları
+* images/ — Sitede kullanılan görsel ve kapak dosyaları
+* kitaplar klasörü Ayrıntılı kitap detayları
 Kurulum ve Çalıştırma:
 
 1- Bu projenin dosyalarını bilgisayarına klonlayın veya indirin.
