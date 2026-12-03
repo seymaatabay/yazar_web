@@ -13,6 +13,9 @@ Proje İçeriği: Biyografi, kitaplık, etkinlik ve iletişim sayfalarından olu
 * style.css — Tüm sayfaların ortak tasarım ve stil kuralları
 * images/ — Sitede kullanılan görsel ve kapak dosyaları
 * kitaplar klasörü Ayrıntılı kitap detayları
+  
+Kullanılan Teknolojiler : HTML CSS JavaScript
+
 Kurulum ve Çalıştırma:
 
 1- Bu projenin dosyalarını bilgisayarına klonlayın veya indirin.
