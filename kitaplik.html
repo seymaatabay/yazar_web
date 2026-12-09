@@ -11,7 +11,7 @@
     <h1>EMRE GÜL</h1>
     <nav>
         <a href="index.html">Anasayfa</a>
-        <a href="biyografi.html" >Biyografi</a>
+        <a href="biyografi.html">Biyografi</a>
         <a href="kitaplik.html" class="aktif">Kitaplık</a>
         <a href="okurkosesi.html">Okur Köşesi</a>
         <a href="etkinlik.html">İmza Günü</a>
@@ -20,6 +20,15 @@
 </header>
 <main> 
     <h1>Kitaplık</h1>
+
+    <!-- ARAMA KUTUSU EKLENDİ -->
+    <div class="arama-alani">
+        <input type="text" id="kitapArama" placeholder="Kitap adı veya alıntı ara...">
+    </div>
+    <p id="sonucYok" style="display: none; text-align: center; margin-top: 20px;">
+        Aradığınız kriterlere uygun kitap bulunamadı.
+    </p>
+
     <div class="kitaplar2"> 
         <div class="kitap-karti"> 
             <a href="kitaplar/maskesizbalo.html">
@@ -114,7 +123,7 @@
         </div>
         <div class="kitap-karti">
             <a href="kitaplar/nar.html">
-                <img  src="images/nar.jpg" alt="nar kitap kapağı" width="200">
+                <img src="images/nar.jpg" alt="nar kitap kapağı" width="200">
                 <h2>Nar</h2>
             </a>
             <p>"Biz, saatlerce bir yıldızın kaymasını bekleyip o kaydıktan sonra tutmuştuk dileğimizi; çünkü o yıldız gökyüzüne ihanet etmişti."</p>
@@ -135,6 +144,38 @@
         </div>
     </div>
 </main>
+
+<!-- JAVASCRIPT KODU -->
+<script>
+    const aramaKutusu = document.getElementById("kitapArama");
+    const kitapKartlari = document.querySelectorAll(".kitap-karti");
+    const sonucYokMesaji = document.getElementById("sonucYok");
+
+    aramaKutusu.addEventListener("input", function () {
+        const aranan = aramaKutusu.value.toLocaleLowerCase("tr").trim();
+        let gorunenKartSayisi = 0;
+
+        kitapKartlari.forEach(function (kart) {
+            // Hem kitap başlığını (h2) hem de alıntıyı (p) kontrol eder
+            const baslik = kart.querySelector("h2").textContent.toLocaleLowerCase("tr");
+            const alinti = kart.querySelector("p").textContent.toLocaleLowerCase("tr");
+
+            if (baslik.includes(aranan) || alinti.includes(aranan)) {
+                kart.style.display = "";
+                gorunenKartSayisi++;
+            } else {
+                kart.style.display = "none";
+            }
+        });
+
+        // Hiçbir kart eşleşmezse uyarı mesajını göster
+        if (gorunenKartSayisi === 0) {
+            sonucYokMesaji.style.display = "block";
+        } else {
+            sonucYokMesaji.style.display = "none";
+        }
+    });
+</script>
 
 </body>
 </html>

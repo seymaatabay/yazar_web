@@ -1,10 +1,13 @@
+/* =========================================
+   GENEL AYARLAR
+   ========================================= */
 
-/* Genel ayarlar */
-
+/* Tüm elementlerin genişlik ve yükseklik hesaplamalarına padding ve border değerlerini dahil eder (Not: Evrensel seçici için '-' yerine '*' kullanılır) */
 * {
     box-sizing: border-box;
 }
 
+/* Sayfanın genel yazı tipi, satır yüksekliği, metin rengi ve arka plan rengini belirler */
 body {
     font-family: "Segoe UI", Arial, sans-serif;
     font-size: 1rem;
@@ -14,6 +17,7 @@ body {
     margin: 0;
 }
 
+/* Ana içerik alanını maksimum 960px genişlikle sınırlar, yatayda ortalar ve beyaz bir kart görünümü verir */
 main {
     max-width: 960px;
     margin: 24px auto;
@@ -22,48 +26,52 @@ main {
     border-radius: 12px;
 }
 
+/* Tüm ana ve alt başlıklar için koyu yeşil marka rengini tanımlar */
 h1, h2, h3 {
     color: #234638;
 }
 
+/* İkinci seviye başlıkların yazı boyutunu ayarlar */
 h2 {
     font-size: 1.4rem;
 }
 
+/* Üçüncü seviye başlıkların yazı boyutunu ayarlar */
 h3 {
     font-size: 1.05rem;
 }
 
+/* Sayfa içindeki tüm bağlantıların (linklerin) varsayılan bordo rengini belirler */
 a {
     color: #8B2635;
 }
 
+/* Bağlantıların üzerine fare ile gelindiğinde rengini koyu yeşile çevirir */
 a:hover {
     color: #234638;
 }
 
+/* Metin içinde öne çıkarılmak istenen kelimeleri bordo ve kalın yapar */
 .vurgu {
     color: #8B2635;
     font-weight: bold;
 }
 
-footer {
-    text-align: center;
-    font-size: 0.9rem;
-    padding: 16px;
-}
 
+/* =========================================
+   ÜST BÖLÜM (HEADER) VE MENÜ (NAV)
+   ========================================= */
 
-/* Üst bölüm ve menü */
-
+/* Üst menü çubuğunu esnek kutu (Flexbox) yapar, elemanları yatayda hizalar ve koyu yeşil arka plan verir */
 header {
-    display: flex;
-    align-items: center;
+    display: flex; /* Elemanları yan yana dizer ve esnek kutu (Flexbox) modelini aktif eder */
+    align-items: center; /* Elemanları dikey eksende tam ortalar */
     gap: 16px;
     padding: 12px 24px;
     background-color: #234638;
 }
 
+/* Üst menüdeki site başlığının (logo/isim) boşluklarını sıfırlar ve tek satırda kalmasını sağlar */
 header h1 {
     margin: 0;
     font-size: 1.4rem;
@@ -71,14 +79,16 @@ header h1 {
     white-space: nowrap;
 }
 
+/* Navigasyon menüsünü sağa yaslar ve küçük ekranlarda linklerin alt satıra geçmesine izin verir */
 nav {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: wrap; /* Menü linkleri ekrana sığmazsa taşmak yerine otomatik alt satıra geçer */
     align-items: center;
     gap: 8px;
     margin-left: auto;
 }
 
+/* Menüdeki her bir bağlantıya buton görünümü kazandırır ve alt çizgiyi kaldırır */
 nav a {
     display: block;
     padding: 8px 12px;
@@ -87,6 +97,7 @@ nav a {
     text-decoration: none;
 }
 
+/* Menü linkinin üzerine gelindiğinde veya o sayfa aktif olduğunda arka planı bordo yapar */
 nav a:hover,
 nav a.aktif {
     background-color: #8B2635;
@@ -94,8 +105,11 @@ nav a.aktif {
 }
 
 
-/* Ana sayfa ve popüler kitaplar */
+/* =========================================
+   ANA SAYFA VE POPÜLER KİTAPLAR
+   ========================================= */
 
+/* Ana sayfadaki yazar tanıtımı ve popüler kitaplar bölümlerini yan yana yerleştirir */
 .ana-icerik {
     display: flex;
     align-items: flex-start;
@@ -103,6 +117,7 @@ nav a.aktif {
     margin-top: 24px;
 }
 
+/* Sol taraftaki yazar tanıtım kutusunun boyutunu, çerçevesini ve arka plan rengini ayarlar */
 .yazar-bolumu {
     flex: 1;
     min-width: 0;
@@ -113,6 +128,7 @@ nav a.aktif {
     border-radius: 10px;
 }
 
+/* Yazar fotoğrafının oranını bozmadan kutuya sığdırır ve köşelerini yuvarlatır */
 .yazar-foto img {
     display: block;
     width: 100%;
@@ -123,19 +139,23 @@ nav a.aktif {
     border-radius: 8px;
 }
 
+/* Yazar bölümündeki başlığın alt boşluğunu düzenler */
 .yazar-bolumu h2 {
     margin-bottom: 8px;
 }
 
+/* Yazar bölümündeki açıklama metninin boyutunu küçültür */
 .yazar-bolumu p {
     font-size: 0.9rem;
 }
 
+/* Sağ taraftaki popüler kitaplar alanının esnek genişliğini ayarlar */
 .populer-kitaplar {
     flex: 1;
     min-width: 0;
 }
 
+/* Popüler kitap kartlarını yan yana dizer ve sığmayanları alt satıra geçirir */
 .kitaplar {
     display: flex;
     justify-content: center;
@@ -145,6 +165,7 @@ nav a.aktif {
     margin-top: 20px;
 }
 
+/* Her bir popüler kitap kartının genişlik sınırlarını ve çerçeve tasarımını belirler */
 .kitap {
     flex: 1 1 140px;
     max-width: 200px;
@@ -155,6 +176,7 @@ nav a.aktif {
     border-radius: 10px;
 }
 
+/* Kitap kapak görselinin kırpılmadan (tamamı görünecek şekilde) kutuya oturmasını sağlar */
 .kitap img {
     display: block;
     width: 100%;
@@ -163,16 +185,19 @@ nav a.aktif {
     margin: 0 auto;
 }
 
+/* Kitap kartı içindeki kitap adının yazı boyutunu ve alt boşluğunu ayarlar */
 .kitap h3 {
     font-size: 0.95rem;
     margin-bottom: 0;
 }
 
+/* "Tüm Kitaplar" bağlantısını içeren alanı sağa hizalar */
 .tum-kitaplar {
     text-align: right;
     margin-top: 16px;
 }
 
+/* "Keşfet" butonunun dolgu, arka plan rengi ve yuvarlatılmış köşe stillerini tanımlar */
 .kesfet {
     display: inline-block;
     margin-top: 8px;
@@ -183,23 +208,29 @@ nav a.aktif {
     border-radius: 5px;
 }
 
+/* "Keşfet" butonunun üzerine gelindiğinde arka plan rengini bordoya dönüştürür */
 .kesfet:hover {
     background-color: #8B2635;
     color: white;
 }
 
 
-/* Biyografi sayfası */
+/* =========================================
+   BİYOGRAFİ SAYFASI
+   ========================================= */
 
+/* Biyografi sayfasının genel metin hizalamasını ortalar */
 .biyografi-sayfasi {
     text-align: center;
 }
 
+/* Biyografi içeriğinin okunabilirliğini artırmak için maksimum genişliğini 760px ile sınırlar */
 .biyografi {
     max-width: 760px;
     margin: 0 auto;
 }
 
+/* Biyografi giriş bölümündeki fotoğraf ve metni yan yana ve dikeyde ortalı hizalar */
 .biyografi-giris {
     display: flex;
     align-items: center;
@@ -207,6 +238,7 @@ nav a.aktif {
     margin-bottom: 20px;
 }
 
+/* Biyografi fotoğrafının genişliğini sabitler ve daralmasını (flex-shrink) engeller */
 .biyografi-giris img {
     width: 280px;
     height: auto;
@@ -214,15 +246,18 @@ nav a.aktif {
     flex-shrink: 0;
 }
 
+/* Biyografi girişindeki metin bloğunun kalan alanı kaplamasını sağlar */
 .biyografi-giris section {
     flex: 1;
 }
 
+/* Biyografi alt başlıklarını sola yaslar ve bordo renk verir */
 .biyografi section h2 {
     color: #8B2635;
     text-align: left;
 }
 
+/* Biyografi paragraflarını iki yana yaslar ve rahat okuma için satır aralığını genişletir */
 .biyografi p {
     text-align: justify;
     line-height: 1.8;
@@ -230,12 +265,16 @@ nav a.aktif {
 }
 
 
-/* Kitaplık sayfası */
+/* =========================================
+   KİTAPLIK SAYFASI
+   ========================================= */
 
+/* Kitaplık sayfasında daha fazla kart sığması için ana kapsayıcı genişliğini 1100px yapar */
 .kitaplik {
     max-width: 1100px;
 }
 
+/* Kitapları 4 sütunlu bir ızgara (CSS Grid) düzeninde sıralar */
 .kitaplar2 {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -243,6 +282,7 @@ nav a.aktif {
     margin-top: 30px;
 }
 
+/* Kitaplık sayfasındaki her bir kitap kartının krem arka planını ve çerçevesini ayarlar */
 .kitap-karti {
     background-color: #F7F2E8;
     border: 1px solid #E2D8CA;
@@ -251,6 +291,7 @@ nav a.aktif {
     text-align: center;
 }
 
+/* Kitap kartı içindeki kapak görselini kesilmeden kutuya sığdırır */
 .kitap-karti img {
     display: block;
     width: 100%;
@@ -259,58 +300,74 @@ nav a.aktif {
     margin: 0 auto;
 }
 
+/* Kitap kartındaki kitap başlığının rengini ve boyutunu düzenler */
 .kitap-karti h2 {
     color: #234638;
     font-size: 1.1rem;
     margin-bottom: 10px;
 }
 
+/* Kitap kartındaki kısa özet metninin rengini ve okunaklılığını ayarlar */
 .kitap-karti p {
     color: #292929;
     font-size: 0.9rem;
     line-height: 1.6;
 }
 
-/* Kitap detay sayfaları */
-/* Kitap detay sayfaları */
 
+/* =========================================
+   KİTAP DETAY SAYFALARI
+   ========================================= */
+
+/* Tekil kitap detay sayfasının içeriğini 700px genişlikle sınırlar ve ortalar */
 .kitap-detay {
     max-width: 700px;
     margin: 30px auto;
     text-align: center;
 }
 
+/* Detay sayfasındaki kitap kapağı görselini ortalar ve boyutlandırır */
 .kitap-detay img {
     display: block;
     width: 220px;
     margin: 20px auto;
 }
 
+/* Kitap tanıtım/detay metinlerini iki yana yaslar ve satır aralığını açar */
 .kitap-detay p {
     text-align: justify;
     line-height: 1.8;
 }
-/* Okur Köşesi formu */
 
+
+/* =========================================
+   OKUR KÖŞESİ FORMU
+   ========================================= */
+
+/* Yorum formunun genişliğini 600px ile sınırlar ve sayfada ortalar */
 .yorum-formu {
     max-width: 600px;
     margin: 30px auto;
 }
 
+/* Form etiketinin üst boşluğunu ayarlar */
 .yorum-formu form {
     margin-top: 20px;
 }
 
+/* Form etiketini (label) ve giriş kutusunu (input) alt alta hizalar */
 .form-grup {
     display: flex;
-    flex-direction: column;
+    flex-direction: column; /* Yan yana değil alt alta olması için */
     margin-bottom: 15px;
 }
 
+/* Form etiketleri ile giriş alanları arasına küçük bir boşluk ekler */
 .form-grup label {
     margin-bottom: 3px;
 }
 
+/* Metin kutularının ve çok satırlı yorum alanının tam genişlikte ve uyumlu görünmesini sağlar */
 .form-grup input,
 .form-grup textarea {
     width: 100%;
@@ -320,11 +377,13 @@ nav a.aktif {
     font-family: inherit;
 }
 
+/* Yorum yazma alanının minimum yüksekliğini belirler ve sadece dikeyde boyutlandırılmasına izin verir */
 .form-grup textarea {
-    min-height: 120px;
-    resize: vertical;
+    min-height: 120px; 
+    resize: vertical; 
 }
 
+/* Form gönderme butonunun renk, iç boşluk ve imleç (el işareti) ayarlarını yapar */
 .yorum-formu button {
     padding: 10px 18px;
     background-color: #234638;
@@ -334,6 +393,28 @@ nav a.aktif {
     cursor: pointer;
 }
 
+/* Gönder butonunun üzerine gelindiğinde rengini bordoya çevirir */
 .yorum-formu button:hover {
     background-color: #8B2635;
+}
+
+.arama-alani {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0 30px 0;
+}
+
+#kitapArama {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px 18px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 25px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+#kitapArama:focus {
+    border-color: #333; /* Tıklanınca kenarlık rengi koyulaşır */
 }
