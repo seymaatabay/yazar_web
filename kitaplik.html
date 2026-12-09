@@ -142,40 +142,6 @@
             </a>
             <p>"Üzerimize yağan her hüzün tıpkı bir kar tanesi gibiydi; soğuktu, canımızı yaktı ama sonunda tüm kirli geçmişi bembeyaz bir örtüyle kapattı."</p>
         </div>
-    </div>
-</main>
-
-<!-- JAVASCRIPT KODU -->
-<script>
-    const aramaKutusu = document.getElementById("kitapArama");
-    const kitapKartlari = document.querySelectorAll(".kitap-karti");
-    const sonucYokMesaji = document.getElementById("sonucYok");
-
-    aramaKutusu.addEventListener("input", function () {
-        const aranan = aramaKutusu.value.toLocaleLowerCase("tr").trim();
-        let gorunenKartSayisi = 0;
-
-        kitapKartlari.forEach(function (kart) {
-            // Hem kitap başlığını (h2) hem de alıntıyı (p) kontrol eder
-            const baslik = kart.querySelector("h2").textContent.toLocaleLowerCase("tr");
-            const alinti = kart.querySelector("p").textContent.toLocaleLowerCase("tr");
-
-            if (baslik.includes(aranan) || alinti.includes(aranan)) {
-                kart.style.display = "";
-                gorunenKartSayisi++;
-            } else {
-                kart.style.display = "none";
-            }
-        });
-
-        // Hiçbir kart eşleşmezse uyarı mesajını göster
-        if (gorunenKartSayisi === 0) {
-            sonucYokMesaji.style.display = "block";
-        } else {
-            sonucYokMesaji.style.display = "none";
-        }
-    });
-</script>
-
+<script src="script.js"></script>
 </body>
 </html>
