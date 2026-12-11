@@ -418,3 +418,107 @@ nav a.aktif {
 #kitapArama:focus {
     border-color: #333; /* Tıklanınca kenarlık rengi koyulaşır */
 }
+/* =========================================
+   İLETİŞİM SAYFASI VE FORM BİLDİRİMLERİ
+   ========================================= */
+
+.form-mesaj {
+    padding: 14px 16px;
+    margin-bottom: 18px;
+    border-radius: 6px;
+    font-weight: 600;
+    border-left: 6px solid;
+}
+
+.form-mesaj.hata {
+    background-color: #FDECEA;
+    color: #8B2635;
+    border-color: #8B2635;
+}
+
+.form-mesaj.basarili {
+    background-color: #E8F5E9;
+    color: #234638;
+    border-color: #234638;
+}
+
+.form-grup input.hatali-giris,
+.form-grup textarea.hatali-giris {
+    border: 2px solid #8B2635;
+    background-color: #FFF5F5;
+}
+
+.sosyal-medya {
+    max-width: 600px;
+    margin: 30px auto 10px auto;
+    padding-top: 20px;
+    border-top: 1px solid #E2D8CA;
+    text-align: center;
+}
+
+.sosyal-medya p {
+    margin: 8px 0;
+}
+/* =========================================
+   İMZA GÜNLERİ SAYFASI
+   ========================================= */
+
+.etkinlik-kategori {
+    margin-top: 28px;
+    margin-bottom: 14px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #E2D8CA;
+    color: #8B2635;
+    font-size: 1.15rem;
+}
+
+.etkinlik-karti {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 18px;
+    margin-bottom: 18px;
+    background-color: #F7F2E8;
+    border: 1px solid #E2D8CA;
+    border-radius: 10px;
+}
+
+.etkinlik-karti.yaklasan {
+    border-left: 5px solid #8B2635;
+}
+
+.etkinlik-karti img {
+    width: 170px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+    border: 1px solid #E2D8CA;
+}
+
+.etkinlik-bilgi {
+    flex: 1;
+}
+
+.etkinlik-bilgi h3 {
+    margin-top: 4px;
+    margin-bottom: 10px;
+    font-size: 1.15rem;
+    color: #234638;
+}
+
+.etkinlik-bilgi p {
+    margin: 5px 0;
+    font-size: 0.95rem;
+}
+
+.etkinlik-etiket {
+    display: inline-block;
+    padding: 3px 10px;
+    margin-bottom: 6px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: white;
+    background-color: #8B2635;
+    border-radius: 20px;
+}
